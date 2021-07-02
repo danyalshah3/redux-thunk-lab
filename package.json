@@ -44,8 +44,8 @@
     "uuid": "^3.0.1"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "mocha test/helpers/browser.js test/*.js",
     "eject": "react-scripts eject"
   }
